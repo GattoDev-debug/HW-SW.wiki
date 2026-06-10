@@ -11,7 +11,7 @@
 duty 0.25 → thinner, more NES-sounding
 duty 0.125 → very thin, almost clicking
 </code></pre>
-<p>Each channel has its own frequency, volume, and duty cycle. Pulse 1 starts enabled by default; Pulse 2 starts disabled.</p>
+<p>Each channel has its own frequency, volume, and duty cycle. Pulse 1 & Pulse 2 start disabled.</p>
 <h3>Triangle</h3>
 <p>A smoother wave than pulse — no harsh edges, sounds rounder. Good for bass lines or melody that needs to sit back in the mix. The math is just an absolute value applied to a sawtooth, which makes the output linearly ramp up and then back down.</p>
 <p>Starts disabled by default.</p>
