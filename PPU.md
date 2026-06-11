@@ -53,10 +53,8 @@ Draws a filled triangle using **scanline rasterization**:
 ### `sprite(x, y, sprite_data)`
 Draws a 2D `Array` of `Color` values as an image. Pixels with `alpha == 0` are skipped, so you get transparency for free.
 
-### `text(x, y, str, color)`
-Renders a string using the built-in pixel font. Each character is 6 pixels wide. The string gets uppercased automatically, so lowercase input is fine. Unknown characters render as `?`.
-
----
+### `text(x, y, str, color, scale)`
+Renders a string using the built-in pixel font. Each character is 6 pixels wide at scale 1. The string is automatically converted to uppercase, so lowercase input is fine. Unknown characters render as ?. The scale parameter multiplies the size of the rendered text (e.g. 2 makes it twice as large in both width and height).
 
 ## The font
 
