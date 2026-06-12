@@ -24,7 +24,7 @@ extends Node
 #class_name ROM  # ← uncomment this when you want to use Template.gd
 ```
 
-Yeah, it's a bit of a stupid solution. It works though.
+Yeah, it's a bit of a stupid solution. It's a temporary solution however.
 
 When writing your own ROM from scratch, just make sure it's the only file with `class_name ROM` uncommented.
 
