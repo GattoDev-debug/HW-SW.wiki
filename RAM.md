@@ -77,8 +77,17 @@ ram.write(12, 100)
 ```
 
 The new value is immediately stored in memory.
+## Increasing and Decreasing memory
 
----
+You may increase a byte by value using:
+```gdscript
+ram.inc(address, value)
+```
+
+You may also decrease a byte by value using:
+```gdscript
+ram.dec(address, value)
+```
 
 ## Clearing memory
 
@@ -129,4 +138,6 @@ The RAM provides four operations:
 | `_ready()` | Allocates the memory array |
 | `read(address)` | Reads one byte |
 | `write(address, value)` | Writes one byte |
+| `inc(address, value)` | Increases one byte by value |
+| `dec(address, value)` | Decreases one byte by value  |
 | `clear()` | Clears the allocated memory |
