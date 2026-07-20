@@ -31,6 +31,9 @@ Draws a straight line between two points using **Bresenham's line algorithm** â€
 ### `rect(x, y, w, h, color)`
 Draws a rectangle outline. Just four `line` calls connecting the corners.
 
+### `rectrot(x, y, size, angle, color)`
+Draws a rotatable rectangle outline
+
 ### `rectfill(x, y, w, h, color)`
 Draws a filled rectangle by calling `line` across each horizontal row from top to bottom.
 
@@ -42,6 +45,9 @@ Draws a filled circle. For each row from `-radius` to `+radius`, it calculates t
 
 ### `triangle(x1,y1, x2,y2, x3,y3, color)`
 Draws a triangle outline â€” three `line` calls between the three vertices.
+
+### `trianglerot(x, y, size, angle, color)`
+Draws a rotatable triangle outline
 
 ### `trianglefill(x1,y1, x2,y2, x3,y3, color)`
 Draws a filled triangle using **scanline rasterization**:
