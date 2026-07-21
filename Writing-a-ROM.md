@@ -6,27 +6,11 @@ A ROM is just a GDScript file. It's your program — the thing that actually run
 
 ## Swapping the active ROM
 
-Only one ROM can run at a time. The project uses `class_name ROM` to identify which file is the active cartridge — so only one file should have it uncommented at a time.
+Only one ROM can run at a time. The project uses the custom "Rom File" field in the CPU node to identify which file is the active cartridge.
 
-`ROM.gd` and `Template.gd` both exist in `Software/`, but if both have `class_name ROM` active simultaneously, Godot will throw a duplicate class error.
+To switch between them, Click on the CPU node in the tree, and drag your file onto the "Rom File" field.
+[!](https://gattodev.tech/media/Screenshot_2026-07-21_21-00-33.png)
 
-To switch between them, comment out `class_name ROM` in the one you're not using:
-
-**In `ROM.gd` (the demo):**
-```gdscript
-extends Node
-class_name ROM  # ← comment this out when using Template.gd
-```
-
-**In `Template.gd`:**
-```gdscript
-extends Node
-#class_name ROM  # ← uncomment this when you want to use Template.gd
-```
-
-Yeah, it's a bit of a stupid solution. It's a temporary solution however.
-
-When writing your own ROM from scratch, just make sure it's the only file with `class_name ROM` uncommented.
 
 ---
 
