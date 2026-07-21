@@ -9,7 +9,7 @@ A ROM is just a GDScript file. It's your program — the thing that actually run
 Only one ROM can run at a time. The project uses the custom "Rom File" field in the CPU node to identify which file is the active cartridge.
 
 To switch between them, Click on the CPU node in the tree, and drag your file onto the "Rom File" field.
-[!](https://gattodev.tech/media/Screenshot_2026-07-21_21-00-33.png)
+[Like so](https://gattodev.tech/media/Screenshot_2026-07-21_21-00-33.png)
 
 
 ---
