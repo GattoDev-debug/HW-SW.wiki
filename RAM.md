@@ -40,7 +40,7 @@ Address   Value
 
 Every address stores a single byte (`0–255`).
 
-The RAM **does** reserve one address for FPS (`255`), Every other memory address is entirely up to the ROM.
+The RAM **does** reserve the last address for FPS (`255` in this case), Every other memory address is entirely up to the ROM.
 
 ---
 
