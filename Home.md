@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>HW-SW</h1>
-<p>A fake retro hardware stack running inside Godot Engine. It has a CPU, a PPU (graphics), and an APU (audio) — all written in GDScript — and you program it by writing ROM scripts that talk to the hardware to make things happen on screen and through speakers.</p>
+<p>A fake retro hardware stack running inside Godot Engine. It has a CPU, a PPU (graphics), APU (audio), and RAM (memory) — all written in GDScript — and you program it by writing ROM scripts that talk to the hardware to make things happen on screen and through speakers.</p>
 <hr>
 <h2>How to run it</h2>
 <ol>
@@ -22,9 +22,10 @@ Page Down | Trigger a crash (demo ROM only)
 <pre><code>CPU
 ├── PPU  (graphics)
 ├── APU  (audio)
+├── RAM  (memory)
 └── ROM  (your program)
 </code></pre>
-<p>The CPU creates the PPU and APU, loads the ROM, injects references to everything into it, and calls <code>rom.tick(delta)</code> every frame. That's the whole system.</p>
+<p>The CPU creates the PPU, APU, RAM, loads the ROM, injects references to everything into it, and calls <code>rom.tick(delta)</code> every frame. That's the whole system.</p>
 <hr>
 <h2>Pages</h2>
 <ul>
