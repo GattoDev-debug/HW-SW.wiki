@@ -31,6 +31,7 @@ Page Down | Trigger a crash (demo ROM only)
 <li>[[CPU]] — lifecycle, halt, panic</li>
 <li>[[PPU]] — framebuffer, drawing functions, font</li>
 <li>[[APU]] — channels, waveforms, register interface</li>
+<li>[[RAM]] — memory</li>
 <li>[[Writing a ROM]] — how to write programs for this thing</li>
 </ul></body></html><!--EndFragment-->
 </body>
