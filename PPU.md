@@ -56,8 +56,17 @@ Draws a filled triangle using **scanline rasterization**:
 3. For each horizontal scanline, interpolates the left and right X edges along the relevant sides
 4. Draws a horizontal line across the span
 
-### `sprite(x, y, sprite_data)`
-Draws a 2D `Array` of `Color` values as an image. Pixels with `alpha == 0` are skipped, so you get transparency for free.
+### `sprite(x, y, sprite_data, palette)`
+Draws a 2D `Array` of palette indices as an image. Index `0` is always treated as transparent and skipped.
+
+| Param | Type | Description |
+|---|---|---|
+| `x` | `int` | X position to draw at |
+| `y` | `int` | Y position to draw at |
+| `sprite_data` | `Array` | 2D array of ints — each value is an index into `palette` |
+| `palette` | `Array[Color]` | The color for each index; index `0` is never drawn |
+
+Need to convert a PNG into `sprite_data` + `palette` arrays? Use the [sprite converter tool](https://gattodev-debug.github.io/HW-SW/Tools/sprite).
 
 ### `text(x, y, str, color, scale,background)`
 Renders a string using the built-in pixel font. Each character is 6 pixels wide at scale 1. The string is automatically converted to uppercase, so lowercase input is fine. Unknown characters render as ?. The scale parameter multiplies the size of the rendered text (e.g. 2 makes it twice as large in both width and height).
